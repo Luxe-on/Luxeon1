@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luxeon</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<header class="navbar">
+ <img src="images/logo.jpg" alt="Luxeon Logo" class="logo">
+ <h1 class="logo-text">LUXEON</h1>
+
+  <div class="cart-icon" id="cart-icon">
+    🛒 <span id="cart-count">0</span>
+  </div>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+	<img src="images/hero.jpg">
+  <div class="hero-content">
+    <h3>Introducing</h3>
+    <h1>Jelly Lamp</h1>
+    <p>
+      <b>A sculptural light born from the fluidity of nature.Hand-crafted translucent form meets warm ambient glow
+       -- designed to transform any space into a sanctuary.</b>
+    </p>
+  </div>
+</section>
+
+<!-- Product Section-->
+  <section class="products" id="products">
+
+  <div class="product-card">
+    <img src="images/jelly-lamp-blue.jpg" alt="Jelly Lamp Ocean">
+    <h3>Jelly Lamp - Ocean</h3>
+    <p class="price">₹1499</p>
+     <button onclick="openProduct('ocean')">View Product</button>
+       <button onclick="addToCart('Jelly Lamp - Ocean', 1499)">Add to Cart</button>
+  </div>
+
+  <div class="product-card">
+    <img src="images/jelly-lamp-pink.jpg" alt="Jelly Lamp Blush">
+    <h3>Jelly Lamp - Blush</h3>
+    <p class="price">₹1599</p>
+   <button onclick="openProduct('blush')">View Product</button>
+    <button onclick="addToCart('Jelly Lamp - Blush', 1599)">Add to Cart</button>
+  </div>
+
+  <div class="product-card">
+    <img src="images/jelly-lamp-amber.jpg" alt="Jelly Lamp Amber">
+    <h3>Jelly Lamp - Amber</h3>
+    <p class="price">₹1499</p>
+     <button onclick="openProduct('amber')">View Product</button>
+       <button onclick="addToCart('Jelly Lamp - Amber', 1499)">Add to Cart</button>
+  </div>
+
+</section>
+
+<!-- Cart Sidebar -->
+<div class="cart" id="cart">
+  <h2>Your Cart</h2>
+
+  <div id="cart-items" class="cart-items"></div>
+
+  <div class="cart-footer">
+    <p id="cart-total"><strong>Total: ₹0</strong></p>
+     <button id="close-cart">Close</button>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product - Luxeon</title>
+  <link rel="stylesheet" href="../products/style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+  <img src="../images/logo.jpg" alt="Luxeon Logo" class="logo">
+  <h1 class="logo-text">LUXEON</h1>
+
+  <div class="cart-icon" id="cart-icon">
+    🛒 <span id="cart-count">0</span>
+  </div>
+</header>
+
+<section class="product-page">
+
+  <!-- Image Slider -->
+  <div class="product-images">
+    <img id="main-image" src="../images/jelly-lamp-blue.jpg">
+
+    <div class="thumbnail-container">
+      <img src="../images/IMG-1.jpg" onclick="changeImage(this)">
+      <img src="../images/IMG-2.jpg" onclick="changeImage(this)">
+      <img src="../images/IMG-3.jpg" onclick="changeImage(this)">
+      <img src="../images/IMG-4.jpg" onclick="changeImage(this)">
+    </div>
+  </div>
+
+  <!-- Product Details -->
+  <div class="product-details">
+    <h2><b>Jelly Lamp - Ocean</b></h2>
+    <p class="price"><b>₹1499</b></p>
+
+    <p class="description">
+     <b> A sculptural light inspired by flowing jellyfish forms. 
+      Perfect for ambient lighting and aesthetic interiors.</b>
+    </p>
+
+    <ul class="features">
+      <li><b>Blue ambient glow</b></li>
+      <li><b>Energy efficient</b></li>
+      <li><b>Modern aesthetic design</b></li>
+    </ul>
+
+    <button class="buy-btn" onclick="buyNow('Jelly Lamp - Ocean', 1499)">
+  Buy Now
+</button>
+
+    <button class="cart-btn" onclick="addToCart('Jelly Lamp - Ocean', 1499)">
+  Add to Cart
+</button>
+  </div>
+
+</section>
+
+<!-- Cart Sidebar -->
+<div class="cart" id="cart">
+  <h2>Your Cart</h2>
+
+  <div id="cart-items" class="cart-items"></div>
+
+  <div class="cart-footer">
+    <p id="cart-total"><strong>Total: ₹0</strong></p>
+    <button id="close-cart">Close</button>
+  </div>
+</div>
+
+<section class="reviews">
+
+  <h3>Customer Reviews</h3>
+
+  <!-- Stars -->
+  <div class="rating-select">
+    <span data-value="1">★</span>
+    <span data-value="2">★</span>
+    <span data-value="3">★</span>
+    <span data-value="4">★</span>
+    <span data-value="5">★</span>
+  </div>
+
+  <!-- Input -->
+  <textarea id="review-text" placeholder="Write your review..."></textarea>
+
+  <button id="submit-review">Submit Review</button>
+
+  <!-- Display -->
+  <div id="reviews-list"></div>
+
+</section>
+
+<script src="../js/main.js"></script>
+</body>
+</html>
